@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Magatte Diaw — CV Finance, Comptabilité &amp; Gestion</title>
+  <meta
+    name="description"
+    content="Curriculum Vitae interactif — Étudiante en Licence 3 Sciences Économiques et de Gestion (Finance & Comptabilité), Comptable chez COSMAKEUP, ex-Gestionnaire de stock."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,400&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#contenu-principal">Aller au contenu principal</a>
+
+  <!-- Barre de progression de lecture architecturale -->
+  <div class="scroll-rail" aria-hidden="true">
+    <div class="scroll-rail__bar" id="scrollProgressBar"></div>
+  </div>
+
+  <!-- En-tête éditorial fixe -->
+  <header class="site-header" id="siteHeader">
+    <div class="site-header__inner">
+      <a href="#hero" class="brand-mark" aria-label="Retour en haut du CV">
+        <span class="brand-mark__seal" id="brandMonogram">MD</span>
+        <span class="brand-mark__text">
+          <span class="brand-mark__name" id="headerName">Magatte Diaw</span>
+          <span class="brand-mark__sub" id="headerRole">Comptable Junior | Gestionnaire | Commerciale | Comptabilité · Finance</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navigation du CV">
+        <a href="#experience" class="site-nav__link" data-section="experience">
+          <span class="nav-idx">01</span> Parcours
+        </a>
+        <a href="#formation" class="site-nav__link" data-section="formation">
+          <span class="nav-idx">02</span> Formation
+        </a>
+        <a href="#competences" class="site-nav__link" data-section="competences">
+          <span class="nav-idx">03</span> Compétences
+        </a>
+        <a href="#profil-langues" class="site-nav__link" data-section="profil-langues">
+          <span class="nav-idx">04</span> Langues &amp; Profil
+        </a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="btn-icon"
+          id="openIdentityDrawerBtn"
+          aria-label="Personnaliser le nom et les coordonnées"
+          title="Personnaliser le nom et les coordonnées"
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 20h9" />
+            <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z" />
+          </svg>
+          <span class="btn-icon__label">Identité</span>
+        </button>
+
+        <button
+          type="button"
+          class="btn-icon"
+          id="themeToggleBtn"
+          aria-label="Basculer entre édition claire et sombre"
+          title="Basculer le thème"
+        >
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+          </svg>
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+          </svg>
+        </button>
+
+        <button type="button" class="btn-primary-sm" id="printCvBtn">
+          <span>Exporter PDF</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="6 9 6 2 18 2 18 9" />
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+            <rect width="12" height="8" x="6" y="14" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenu-principal">
+    <!-- Bandeau d'en-tête imprimable uniquement en PDF -->
+    <section class="print-header" aria-hidden="true">
+      <div class="print-header__top">
+        <div class="print-header__left">
+          <p class="print-header__kicker">CURRICULUM VITAE · FINANCE, COMPTABILITÉ &amp; GESTION</p>
+          <h1 class="print-header__name" id="printName">Magatte Diaw</h1>
+          <p class="print-header__role" id="printRole">Comptable Junior | Gestionnaire | Commerciale | Comptabilité · Finance</p>
+        </div>
+        <div class="print-header__right" id="printContactList">
+          <span>Dakar - Touba, Sénégal</span>
+          <span>msdiaw34@gmail.com</span>
+          <span>+221 77 458 51 69</span>
+          <span>linkedin.com/in/magatte-diaw-79396037b</span>
+        </div>
+      </div>
+      <p class="print-header__summary" id="printSummary"></p>
+    </section>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="hero">
+      <div class="container">
+        <div class="hero__meta-row reveal-up">
+          <span class="status-pill">
+            <span class="status-pill__dot" aria-hidden="true"></span>
+            <span id="heroBadge">Licence 3 Finance &amp; Comptabilité · En poste</span>
+          </span>
+          <span class="mono-meta" id="heroLocation">Dakar - Touba, Sénégal</span>
+        </div>
+
+        <div class="hero__grid">
+          <div class="hero__editorial">
+            <p class="eyebrow reveal-up" data-delay="1" id="heroEyebrow">
+              Dossier Professionnel — Édition 2026
+            </p>
+            <h1 class="hero__title">
+              <span class="line-mask"><span class="line-reveal" data-delay="1">Rigueur comptable,</span></span>
+              <span class="line-mask"><span class="line-reveal" data-delay="2"><em>maîtrise des flux</em></span></span>
+              <span class="line-mask"><span class="line-reveal" data-delay="3">&amp; vision opérationnelle.</span></span>
+            </h1>
+
+            <div class="hero__identity-plate reveal-up" data-delay="3" id="heroIdentityPlate">
+              <div class="identity-plate__main">
+                <span class="mono-label">Candidate</span>
+                <strong class="identity-plate__name" id="heroCandidateName">Magatte Diaw</strong>
+                <span class="identity-plate__role" id="heroRoleTitle">Comptable Junior | Gestionnaire | Commerciale | Comptabilité · Finance</span>
+              </div>
+              <div class="identity-plate__contacts" id="heroContactsContainer">
+                <a href="mailto:msdiaw34@gmail.com">msdiaw34@gmail.com</a>
+                <a href="tel:+221774585169">+221 77 458 51 69</a>
+                <a href="https://www.linkedin.com/in/magatte-diaw-79396037b" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+              </div>
+            </div>
+
+            <p class="hero__summary reveal-up" data-delay="4" id="heroSummary">
+              Étudiante en Licence 3 Sciences Économiques et de Gestion (spécialisation Finance et Comptabilité à l’Université numérique Cheikh Hamidou Kane, ex-UVS), je combine une pratique quotidienne de la comptabilité sous SAGE, du suivi de caisse, de la gestion des stocks et des missions commerciales avec une approche agile de la gestion de projet et des solutions SaaS.
+            </p>
+
+            <div class="hero__cta-row reveal-up" data-delay="5">
+              <a href="#experience" class="btn-editorial">
+                <span>Explorer le parcours</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 5v14M19 12l-7 7-7-7" />
+                </svg>
+              </a>
+              <a href="#contact-footer" class="btn-ghost">
+                <span>Prendre contact</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Carte Ledger Synthèse -->
+          <aside class="ledger-card reveal-up" data-delay="3" aria-label="Synthèse du dossier">
+            <div class="ledger-card__header">
+              <span class="mono-label">SYNTHÈSE EXÉCUTIVE</span>
+              <span class="mono-meta">RÉF. UVS—2026</span>
+            </div>
+            <div class="ledger-card__rows" id="heroHighlights"></div>
+            <div class="ledger-card__footer">
+              <span class="mono-meta">Polyvalence terrain · Orientation SaaS</span>
+              <span class="ledger-stamp" aria-hidden="true">VÉRIFIÉ</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01. EXPÉRIENCE PROFESSIONNELLE -->
+    <section class="section section--bordered" id="experience" data-observe-section="experience">
+      <div class="container">
+        <div class="section-layout">
+          <div class="section-rail">
+            <div class="section-rail__sticky">
+              <span class="section-index mono-label">01 / EXPÉRIENCE</span>
+              <h2 class="section-title">Parcours<br /><em>Professionnel</em></h2>
+              <p class="section-lead">
+                Une progression cohérente de la gestion physique des flux à la tenue comptable complète et au pilotage de projet commercial.
+              </p>
+
+              <!-- Indicateur dynamique du poste actif au scroll -->
+              <div class="active-role-tracker" aria-live="polite">
+                <span class="mono-label">Chapitre actif</span>
+                <strong class="active-role-tracker__company" id="activeRoleCompany">COSMAKEUP</strong>
+                <span class="active-role-tracker__period mono-meta" id="activeRolePeriod">Août 2024 — Aujourd’hui</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="section-content">
+            <div class="experience-list" id="experienceList"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02. FORMATION -->
+    <section class="section section--bordered" id="formation" data-observe-section="formation">
+      <div class="container">
+        <div class="section-header-split reveal-up">
+          <div>
+            <span class="section-index mono-label">02 / CURSUS &amp; SPÉCIALISATION</span>
+            <h2 class="section-title">Formation &amp; <em>Montée en Compétences</em></h2>
+          </div>
+          <p class="section-lead section-lead--right">
+            Alliance entre socle académique en finance-comptabilité et culture produit orientée solutions SaaS.
+          </p>
+        </div>
+
+        <div class="education-grid" id="educationGrid"></div>
+      </div>
+    </section>
+
+    <!-- 03. COMPÉTENCES & OUTILS -->
+    <section class="section section--bordered" id="competences" data-observe-section="competences">
+      <div class="container">
+        <div class="section-header-split reveal-up">
+          <div>
+            <span class="section-index mono-label">03 / EXPERTISE OPÉRATIONNELLE</span>
+            <h2 class="section-title">Matrice de <em>Compétences</em></h2>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filtrer les domaines de compétences">
+            <button type="button" class="filter-tab is-active" role="tab" aria-selected="true" data-filter="all">
+              Toutes
+            </button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="finance">
+              Comptabilité
+            </button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="tools">
+              Outils &amp; SAGE
+            </button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="project">
+              Projet &amp; Commercial
+            </button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="digital">
+              Digital &amp; SaaS
+            </button>
+          </div>
+        </div>
+
+        <div class="skills-matrix" id="skillsMatrix"></div>
+      </div>
+    </section>
+
+    <!-- 04. LANGUES, QUALITÉS & INTÉRÊTS -->
+    <section class="section section--bordered" id="profil-langues" data-observe-section="profil-langues">
+      <div class="container">
+        <div class="section-header-split reveal-up">
+          <div>
+            <span class="section-index mono-label">04 / IDENTITÉ OPÉRATIONNELLE</span>
+            <h2 class="section-title">Langues, Qualités &amp; <em>Centres d’Intérêt</em></h2>
+          </div>
+        </div>
+
+        <div class="dossier-triptych">
+          <!-- Langues -->
+          <div class="triptych-col reveal-up" data-delay="1">
+            <div class="triptych-col__head">
+              <span class="mono-label">LANGUES</span>
+              <span class="mono-meta">4 LANGUES</span>
+            </div>
+            <ul class="language-list" id="languageList"></ul>
+          </div>
+
+          <!-- Qualités -->
+          <div class="triptych-col reveal-up" data-delay="2">
+            <div class="triptych-col__head">
+              <span class="mono-label">SAVOIR-ÊTRE</span>
+              <span class="mono-meta">7 ATOUTS CLÉS</span>
+            </div>
+            <ul class="qualities-list" id="qualitiesList"></ul>
+          </div>
+
+          <!-- Centres d'intérêt -->
+          <div class="triptych-col reveal-up" data-delay="3">
+            <div class="triptych-col__head">
+              <span class="mono-label">CENTRES D’INTÉRÊT</span>
+              <span class="mono-meta">ORIENTATION</span>
+            </div>
+            <ul class="interests-list" id="interestsList"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER EXÉCUTIF -->
+  <footer class="site-footer" id="contact-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-grid__lead">
+          <span class="mono-label">DISPONIBILITÉ &amp; CONTACT</span>
+          <h2 class="footer-title">
+            Prête à structurer votre comptabilité et vos opérations.
+          </h2>
+          <p class="footer-copy">
+            Disponible pour des opportunités en comptabilité, finance d’entreprise, contrôle de gestion junior, gestion des stocks ou coordination opérationnelle.
+          </p>
+        </div>
+
+        <div class="footer-grid__actions">
+          <div class="footer-contact-card" id="footerContactCard">
+            <div class="footer-contact-row">
+              <span class="mono-label">Candidate</span>
+              <span id="footerName">Magatte Diaw</span>
+            </div>
+            <div class="footer-contact-row">
+              <span class="mono-label">Localisation</span>
+              <span id="footerLocation">Dakar - Touba, Sénégal</span>
+            </div>
+            <div class="footer-contact-row" id="footerEmailRow">
+              <span class="mono-label">Email</span>
+              <span id="footerEmail"><a href="mailto:msdiaw34@gmail.com">msdiaw34@gmail.com</a></span>
+            </div>
+            <div class="footer-contact-row" id="footerPhoneRow">
+              <span class="mono-label">Téléphone</span>
+              <span id="footerPhone"><a href="tel:+221774585169">+221 77 458 51 69</a></span>
+            </div>
+            <div class="footer-contact-row" id="footerLinkedinRow">
+              <span class="mono-label">LinkedIn</span>
+              <span id="footerLinkedin"><a href="https://www.linkedin.com/in/magatte-diaw-79396037b" target="_blank" rel="noopener noreferrer">Profil LinkedIn ↗</a></span>
+            </div>
+          </div>
+
+          <div class="footer-buttons">
+            <button type="button" class="btn-editorial" id="footerEditIdentityBtn">
+              Personnaliser mes coordonnées
+            </button>
+            <button type="button" class="btn-ghost" id="footerPrintBtn">
+              Imprimer / PDF (A4)
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span class="mono-meta">Édition Portfolio CV · Architecture HTML/CSS/JS</span>
+        <a href="#hero" class="mono-meta back-to-top">Haut de page ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Tiroir latéral de personnalisation de l'en-tête (sauvegardé en localStorage) -->
+  <div class="drawer-backdrop" id="identityDrawerBackdrop" hidden></div>
+  <aside
+    class="identity-drawer"
+    id="identityDrawer"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="drawerTitle"
+    hidden
+  >
+    <div class="identity-drawer__header">
+      <div>
+        <span class="mono-label">CONFIGURATION DU DOSSIER</span>
+        <h2 id="drawerTitle">Identité &amp; Coordonnées</h2>
+      </div>
+      <button type="button" class="btn-close" id="closeDrawerBtn" aria-label="Fermer le panneau">
+        ✕
+      </button>
+    </div>
+
+    <p class="identity-drawer__hint">
+      Complétez vos informations personnelles ci-dessous. Elles mettent immédiatement à jour le CV à l’écran et l’export PDF (sauvegarde locale dans votre navigateur).
+    </p>
+
+    <form id="identityForm" class="identity-form">
+      <div class="form-field">
+        <label for="inputFullName">Nom complet</label>
+        <input id="inputFullName" name="fullName" type="text" placeholder="Ex : Mariama Ndiaye" autocomplete="name" />
+      </div>
+
+      <div class="form-field">
+        <label for="inputRoleTitle">Titre affiché</label>
+        <input id="inputRoleTitle" name="roleTitle" type="text" placeholder="Comptable Junior | Gestionnaire | Commerciale | Comptabilité · Finance" />
+      </div>
+
+      <div class="form-field">
+        <label for="inputLocation">Ville / Disponibilité</label>
+        <input id="inputLocation" name="location" type="text" placeholder="Ex : Dakar, Sénégal · Disponible" />
+      </div>
+
+      <div class="form-field">
+        <label for="inputEmail">Adresse email</label>
+        <input id="inputEmail" name="email" type="email" placeholder="exemple@domaine.com" autocomplete="email" />
+      </div>
+
+      <div class="form-field">
+        <label for="inputPhone">Téléphone</label>
+        <input id="inputPhone" name="phone" type="tel" placeholder="+221 77 000 00 00" autocomplete="tel" />
+      </div>
+
+      <div class="form-field">
+        <label for="inputLinkedin">Lien LinkedIn (optionnel)</label>
+        <input id="inputLinkedin" name="linkedin" type="url" placeholder="https://linkedin.com/in/..." />
+      </div>
+
+      <div class="identity-form__actions">
+        <button type="submit" class="btn-editorial btn-full">Appliquer au CV</button>
+        <button type="button" class="btn-ghost btn-full" id="resetIdentityBtn">Réinitialiser</button>
+      </div>
+    </form>
+  </aside>
+
+  <script src="./js/cv-data.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
